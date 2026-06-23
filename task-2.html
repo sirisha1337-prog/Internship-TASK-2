@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 Professional Project</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🚀 Task 2
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#tasks">Tasks</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+            <li>
+                <a href="#touch">Get In Touch</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Header -->
+
+    <header id="home">
+
+        <h1>
+            🚀 Task 2 
+              Contact Form + Dynamic To-Do List Application📆
+        </h1>
+
+    </header>
+
+    <div class="container">
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div class="card">
+
+                <i class="fas fa-users"></i>
+
+                <h3>500+</h3>
+
+                <p>Users</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fas fa-tasks"></i>
+
+                <h3>1000+</h3>
+
+                <p>Tasks Managed</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fas fa-envelope"></i>
+
+                <h3>250+</h3>
+
+                <p>Messages</p>
+
+            </div>
+
+        </div>
+
+        <!-- Main Section -->
+
+        <div class="main-section" id="tasks">
+
+            <!-- Contact Form -->
+
+            <div class="box">
+
+                <h2>📩 Contact Form</h2>
+
+                <form id="contactForm">
+
+                    <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Name">
+
+                    <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Email">
+
+                    <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Enter Message"></textarea>
+
+                    <button type="submit">
+                        Submit
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- To Do List -->
+
+            <div class="box">
+
+                <h2>✅ To-Do List</h2>
+
+                <h3 id="countdown"></h3>
+
+                <div class="progress-box">
+
+                    <strong>
+                        Progress:
+                    </strong>
+
+                    <span id="progress">
+                        0%
+                    </span>
+
+                </div>
+
+                <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter Task">
+
+                <button onclick="addTask()">
+                    Add Task
+                </button>
+
+                <div id="taskContainer">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Contact Information -->
+
+        <div class="contact-info" id="contact">
+
+            <div class="info-box">
+
+                <i class="fas fa-phone"></i>
+
+                <h3>Phone</h3>
+
+                <p>+91 XXXXX XXXXX</p>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fas fa-envelope"></i>
+
+                <h3>Email</h3>
+
+                <p>yourmail@gmail.com</p>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fab fa-github"></i>
+
+                <h3>GitHub</h3>
+
+                <p>
+                    github.com/yourprofile
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Get In Touch -->
+
+        <section
+        id="touch"
+        class="touch-section">
+
+            <h2>
+                Get In Touch
+            </h2>
+
+            <p>
+                Feel free to connect
+                with me for projects
+                and collaborations.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+                <a href="#">
+                    <i class="fas fa-envelope"></i>
+                    Email
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Sirisha C |
+            Web Development Internship
+            Task 2
+        </p>
+
+    </footer>
+
+    <script src="script1.js"></script>
+
+</body>
+</html>
